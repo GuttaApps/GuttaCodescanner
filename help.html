@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Gutta Code Scanner</title>
+<meta name="description" content="How to use Gutta Code Scanner.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="./"><img src="icon.png" alt="">Gutta Code Scanner</a>
+  <nav><a href="./">Home</a><a href="help.html" aria-current="page">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+</div></header>
+
+<main class="help">
+<h1>Help</h1>
+<p class="meta">For version 1.0</p>
+<div class="summary toc"><strong>On this page</strong><ol><li><a href="#scan">Scan codes</a></li><li><a href="#types">Codes it can read</a></li><li><a href="#status">What the labels mean</a></li><li><a href="#stock">Count stock</a></li><li><a href="#products">Add product names</a></li><li><a href="#pictures">Keep pictures</a></li><li><a href="#export">Export</a></li><li><a href="#system">Connect a system</a></li><li><a href="#shopping">Shopping</a></li></ol></div>
+<h2 id="scan">Scan codes</h2>
+<ol>
+<li>On the home screen, choose a <em>Work type</em> and the list new codes go to.</li>
+<li>Tap <em>Scan Codes</em> and point the camera at a code. Several at once is fine.</li>
+<li>A green outline means the code is recorded. Move it out of the picture before scanning the same code again.</li>
+<li>Tap <em>Done</em>.</li>
+</ol><p>For tiny codes, tap the zoom button (1×, 2×, 4×) instead of moving closer. In poor light, tap the light button.</p><p>You can also use <em>Choose Photos</em> for up to 30 photos, or <em>Type or Use a Bluetooth Scanner</em> for damaged labels and handheld scanners in keyboard mode.</p>
+<h2 id="types">Codes it can read</h2>
+<div class="table-wrap"><table>
+<tr><th>Where</th><th>Codes</th></tr>
+<tr><td>Shops</td><td>EAN-13, EAN-8, UPC-A, UPC-E, GS1 DataBar</td></tr>
+<tr><td>Shipping and warehouses</td><td>Code 128, GS1-128, ITF-14, Interleaved 2 of 5, Code 93, Codabar, MSI Plessey</td></tr>
+<tr><td>Industry and healthcare</td><td>Code 39, Data Matrix, GS1 DataMatrix, Micro QR</td></tr>
+<tr><td>Links, tickets, documents</td><td>QR Code, Aztec, PDF417, MicroPDF417</td></tr>
+</table></div><p>MaxiCode, Code 11 and postal bar codes can't be read. Type the number printed under the code instead. To make scanning quicker, turn off types you don't use in <em>Settings</em> → <em>Code types</em>.</p>
+<h2 id="status">What the labels mean</h2>
+<div class="table-wrap"><table>
+<tr><th>Label</th><th>Meaning</th></tr>
+<tr><td>New</td><td>Ready to export or send.</td></tr>
+<tr><td>Check</td><td>Something looks wrong, such as a bad check digit, or the code is private. It waits for you.</td></tr>
+<tr><td>Exported</td><td>Put in a file.</td></tr>
+<tr><td>Sent</td><td>Accepted by your system.</td></tr>
+</table></div><p>To release a code marked Check, open it, read the note and tap <em>Mark as Checked</em>. Private codes, such as Wi-Fi passwords, NRIC and FIN numbers, ID cards, boarding passes and sign-in secrets, are never exported or sent unless you turn off <em>Keep private</em> for that code.</p>
+<h2 id="stock">Count stock</h2>
+<div class="table-wrap"><table>
+<tr><th>Work type</th><th>What it does</th></tr>
+<tr><td>Record</td><td>Keeps the code. Stock doesn't change.</td></tr>
+<tr><td>Stock In</td><td>Adds each scan to stock on hand.</td></tr>
+<tr><td>Stock Out</td><td>Takes each scan off stock on hand.</td></tr>
+<tr><td>Stock Count</td><td>Sets stock to what you count in the current list.</td></tr>
+</table></div><p>To count again later, start a new list first. Scans in the same list are added together. See the result under <em>Stock</em>.</p>
+<h2 id="products">Add product names</h2>
+<p>A bar code holds a number, not a name. Under <em>Products</em>, tap <em>Import from Excel or CSV</em>. The file needs a column named Barcode or Code. It can also have Name, SKU, Unit, Price, Location, Stock and Reorder level, in English or Chinese. Save old .xls and Numbers files as .xlsx or CSV first.</p>
+<h2 id="pictures">Keep pictures</h2>
+<p>With <em>Save a picture with each scan</em> on, the app keeps the picture each code was read from. In the scanner, <em>Add Picture</em> takes one more, for example of the item or any damage. A code can have up to 10 pictures.</p><p>No picture is saved automatically when a private code is in view. Pictures can show people or papers nearby, so check them before you share.</p>
+<h2 id="export">Export</h2>
+<div class="table-wrap"><table>
+<tr><th>Format</th><th>What is in it</th></tr>
+<tr><td>Excel (.xlsx)</td><td>Records and stock, with small pictures</td></tr>
+<tr><td>CSV</td><td>Records, with picture file names</td></tr>
+<tr><td>JSON</td><td>Records, with picture file names</td></tr>
+<tr><td>SQLite</td><td>Records, stock and full-size pictures</td></tr>
+<tr><td>Dataset (.zip)</td><td>Excel and CSV files, full-size pictures, and a list of the codes in each picture</td></tr>
+</table></div><p>In <em>My Codes</em>, use <em>Export New</em>, the ⋯ menu of a list, or <em>Export All</em>. To match your system, choose, rename and reorder columns in <em>Settings</em> → <em>Columns and names</em>.</p><p><strong>Before you clear codes:</strong> clearing sent or exported codes also deletes their pictures from the app.</p>
+<h2 id="system">Connect a system</h2>
+<p>In <em>Settings</em> → <em>Connect to a system</em>, choose the kind of system and enter its address. The address must start with <code>https://</code>. Then tap <em>Test Connection</em>.</p><ul>
+<li><strong>Any system:</strong> records are sent as JSON to an API or webhook. The test sends one record named "Gutta test item".</li>
+<li><strong>SAP S/4HANA and SAP Business One:</strong> Stock In and Stock Out records become goods movements, one document each, after you confirm. The test only signs in. A posted movement can only be corrected in SAP, so agree the settings with your SAP team and try a test system first.</li>
+</ul><p>Purchase order receipts, serial numbers and stock counts are not posted to SAP yet.</p>
+<h2 id="shopping">Shopping</h2>
+<p>Tap <em>Shopping</em> → <em>Scan Items</em>. Type the price on the shelf the first time; the app remembers it. Set a budget if you want one.</p><p><strong>Pay at the store before you leave.</strong> The list is not a payment or a receipt. Paying in the app works only in a store that is connected to it, and no supermarket is connected yet. The demo store shows how it will work: no money moves, and its pass is not valid in any shop.</p>
+<p class="top">Still stuck? See <a href="support.html">Support</a>.</p>
+</main>
+
+<footer class="site"><div class="inner">
+  © 2026 GUTTA SOFTWARE PTE. LTD. · <a href="help.html">Help</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a> · <a href="mailto:dev@guttasingapore.com">dev@guttasingapore.com</a>
+</div></footer>
+</body>
+</html>
